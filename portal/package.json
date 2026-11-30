@@ -1,7 +1,7 @@
 {
   "name": "momentum-portal",
   "private": true,
-  "version": "1.0.1",
+  "version": "7.0.0-rc7",
   "type": "module",
   "scripts": {
     "prestart": "node ./src/setupEnv.cjs",
@@ -13,7 +13,7 @@
   "dependencies": {
     "@ark-ui/react": "^5.26.0",
     "@date-fns/utc": "^2.1.0",
-    "@kineticdata/react": "7.0.0-rc4",
+    "@kineticdata/react": "7.0.0-rc7",
     "@reduxjs/toolkit": "^2.3.0",
     "@tabler/icons-react": "3.34.0",
     "@toast-ui/react-editor": "^3.2.3",
@@ -23,18 +23,23 @@
     "immer": "^10.1.1",
     "jquery": "^3.5.0",
     "lodash-es": "^4.18.1",
-    "moment": "2.29.4",
+    "moment": "2.31.0",
     "prop-types": "^15.8.1",
-    "qs": "^6.14.2",
+    "qs": "^6.16.2",
     "react": "^18.2.0",
     "react-app-polyfill": "^1.0.6",
     "react-beautiful-dnd": "^11.0.5",
     "react-dom": "^18.2.0",
     "react-redux": "^9.1.2",
-    "react-router-dom": "^6.30.3"
+    "react-router-dom": "^6.30.6"
   },
   "resolutions": {
-    "@kineticdata/react/draft-js/immutable": "3.8.3"
+    "@kineticdata/react/draft-js/immutable": "3.8.4",
+    "follow-redirects": "^1.16.2",
+    "moment": "^2.31.0",
+    "prosemirror-model": "^1.25.13",
+    "prosemirror-view": "^1.42.3",
+    "qs": "^6.16.2"
   },
   "devDependencies": {
     "@eslint/compat": "^1.4.0",
